@@ -1,0 +1,15 @@
+[project]
+name = "recommendation-movies"
+version = "0.1.0"
+description = "Movie recommendation system with Flask API"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "flask>=3.1.2",
+    "flask-cors>=5.0.0",
+    "h5py>=3.15.1",
+    "joblib>=1.4.0",
+    "pandas>=3.0.0",
+    "scikit-learn>=1.8.0",
+    "tensorflow>=2.20.0",
+]
